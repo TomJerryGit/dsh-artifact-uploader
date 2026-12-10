@@ -37,19 +37,19 @@
          "bundles": [
            "@deepseek-ai/dsh-base",
            "@deepseek-ai/dsh-web-app",
-           "@local/artifact-uploader"
+           "dsh-artifact-uploader"
          ]
        }
      },
      "dependencies": {
-       "@local/artifact-uploader": "link:D:/beeofficeV/dsh-uploader"
+       "dsh-artifact-uploader": "link:D:/beeofficeV/dsh-uploader"
      }
    }
    ```
 
 3. 重启 DSH。插件加载后，输入框下方会出现「文件上传器」面板，同时向所有会话注册 3 个 `artifact_*` 工具。
 
-> 包名保持 `@local/artifact-uploader`，因为它是通过 `link:` 安装的本地插件，不发布到 npm；仓库名与包名可以不同。
+> 包名 `dsh-artifact-uploader` 同时发布在 npm：`npm i dsh-artifact-uploader`，正式安装用 npm 依赖即可；上面的 `link:` 写法用于本地开发修改源码。
 
 ## 使用
 
@@ -164,7 +164,7 @@ docs/DETAIL.md        英文说明
 
 A DSH plugin with four entry points: a drag-and-drop upload panel under the composer, `artifact_share_file` (copy files into a profile-wide shared directory), `artifact_s3_upload` (resumable multipart upload to S3/R2/MinIO) and `artifact_release_publish` (idempotent GitHub/Gitea release: push refs, create the release, upload and verify assets).
 
-Requires DSH, Windows PowerShell 5.1, `gh` (or `BEEOFFICE_GITEA_TOKEN`), and Python with `boto3` for S3. Install by cloning the repo, adding `"@local/artifact-uploader": "link:<path>"` to the profile `package.json` and listing the package in `dsh.profile.bundles`, then restarting DSH.
+Requires DSH, Windows PowerShell 5.1, `gh` (or `BEEOFFICE_GITEA_TOKEN`), and Python with `boto3` for S3. Install by cloning the repo, adding `"dsh-artifact-uploader": "1.0.0"` (or `link:<path>` for local development) to the profile `package.json` and listing the package in `dsh.profile.bundles`, then restarting DSH.
 
 ## License
 

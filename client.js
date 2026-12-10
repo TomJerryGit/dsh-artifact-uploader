@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/artifact-uploader',
+  id: 'dsh-artifact-uploader',
   factory(require) {
     const React = require('react')
     const h = React.createElement

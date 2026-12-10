@@ -1,9 +1,27 @@
 {
-  "name": "@local/artifact-uploader",
+  "name": "dsh-artifact-uploader",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
-  "description": "Upload arbitrary files to S3-compatible storage and publish Git releases from any workspace.",
+  "description": "Upload arbitrary files to S3-compatible storage and publish GitHub/Gitea releases from any DSH workspace.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "upload",
+    "s3",
+    "r2",
+    "minio",
+    "release"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TomJerryGit/dsh-artifact-uploader.git"
+  },
+  "homepage": "https://github.com/TomJerryGit/dsh-artifact-uploader#readme",
+  "bugs": {
+    "url": "https://github.com/TomJerryGit/dsh-artifact-uploader/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

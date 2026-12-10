@@ -11,7 +11,7 @@
 
 ### 安装
 
-下载 `dsh-artifact-uploader-1.0.0.zip` 解压到任意目录，在 DSH profile 的 `package.json` 中加入 `"@local/artifact-uploader": "link:<解压目录>"` 并登记到 `dsh.profile.bundles`，重启 DSH。
+下载 `dsh-artifact-uploader-1.0.0.zip` 解压到任意目录，或直接 `npm i dsh-artifact-uploader`，在 DSH profile 的 `package.json` 中把它登记到 `dsh.profile.bundles`，重启 DSH。
 
 ### 要求
 
