@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Artifact uploader",
+    "description": "Upload any local file to S3/R2/MinIO with resumable multipart, or publish GitHub/Gitea releases from any workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}

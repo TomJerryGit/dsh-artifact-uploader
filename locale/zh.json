@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "文件上传器",
+    "description": "在任意工作区把文件分片续传上传到 S3/R2/MinIO，或发布 GitHub/Gitea Release。",
+    "detail": "docs/DETAIL.md"
+  }
+}

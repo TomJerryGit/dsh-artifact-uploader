@@ -1,0 +1,11 @@
+{
+  "provider": "github",
+  "repo": "TomJerryGit/dsh-artifact-uploader",
+  "remote": "origin",
+  "branch": "main",
+  "tag": "v1.0.0",
+  "title": "{repo} {version}",
+  "notes": "docs/release-notes-v{version}.md",
+  "assetsDir": "release-archive/{tag}",
+  "prerelease": false
+}

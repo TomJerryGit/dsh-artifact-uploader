@@ -1,0 +1,3 @@
+- insert:
+    - id: artifact-uploader
+      name: '@local/artifact-uploader'
