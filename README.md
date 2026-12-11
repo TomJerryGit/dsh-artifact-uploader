@@ -1,5 +1,7 @@
 # 文件上传器 · Artifact Uploader
 
+[![npm](https://img.shields.io/npm/v/dsh-artifact-uploader)](https://www.npmjs.com/package/dsh-artifact-uploader) [![license](https://img.shields.io/npm/l/dsh-artifact-uploader)](LICENSE)
+
 一个 [DSH（DeepSeek Harness）](https://github.com/deepseek-ai) 插件：把本地文件跨工作区共享、分片续传上传到 S3 / Cloudflare R2 / MinIO，或者一条命令发布 GitHub / Gitea Release。
 
 在输入框下方还会出现一个可拖拽的「文件上传器」面板，文件落盘后直接给出路径和 SHA-256。
