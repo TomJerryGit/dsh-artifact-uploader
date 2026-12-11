@@ -4,3 +4,4 @@ release-archive/.s3-state/
 *.log
 Thumbs.db
 .DS_Store
+dist-pack/

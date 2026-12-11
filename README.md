@@ -22,6 +22,16 @@
 - `gh` 已登录（GitHub），或设置了 `BEEOFFICE_GITEA_TOKEN`（Gitea）；
 - Python 与 `boto3`（仅 S3 上传需要）。
 
+### 方式 A：从 npm 安装（推荐）
+
+```powershell
+npm i dsh-artifact-uploader
+```
+
+然后把包名登记到 profile 的 `dsh.profile.bundles`（依赖写 `"dsh-artifact-uploader": "1.0.0"`），重启 DSH。
+
+### 方式 B：从源码安装（本地开发）
+
 1. 克隆仓库到本地任意目录：
 
    ```powershell
@@ -49,7 +59,7 @@
 
 3. 重启 DSH。插件加载后，输入框下方会出现「文件上传器」面板，同时向所有会话注册 3 个 `artifact_*` 工具。
 
-> 包名 `dsh-artifact-uploader` 同时发布在 npm：`npm i dsh-artifact-uploader`，正式安装用 npm 依赖即可；上面的 `link:` 写法用于本地开发修改源码。
+> 从 npm 安装时依赖写 `"dsh-artifact-uploader": "1.0.0"`；上面的 `link:` 写法用于本地开发、直接改源码。
 
 ## 使用
 
